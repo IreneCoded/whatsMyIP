@@ -16,7 +16,7 @@ export default function CountrySelect(props) {
 
     
 
-  const [country, setCountry] = useState(props.code);
+  const [country] = useState(props.code);
   const ID = country
   const LIST_COUNTRIES = gql`
     {
