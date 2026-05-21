@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React from 'react';
 import {ApolloClient, InMemoryCache, gql, useQuery} from '@apollo/client';
 import Flag from './flag';
 
@@ -16,7 +16,7 @@ export default function CountrySelect(props) {
 
     
 
-  const [country, setCountry] = useState(props.code);
+  const country = props.code;
   const ID = country
   const LIST_COUNTRIES = gql`
     {
